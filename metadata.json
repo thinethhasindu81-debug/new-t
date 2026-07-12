@@ -1,0 +1,6 @@
+{
+  "name": "Thinu Cabs & Tours",
+  "description": "Premium Taxi & Tour Services Across Sri Lanka for International Travelers. Explore Sigiriya, Ella, Nuwara Eliya, and more with professional drivers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
